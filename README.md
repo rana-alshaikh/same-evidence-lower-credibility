@@ -61,15 +61,7 @@ key = pd.read_csv("answer_key.csv", encoding="utf-8-sig")
 data = items.merge(key, on=["item_id", "presentation_order"])
 ```
 
-## How the Arabic versions were prepared
 
-The English items were drafted and refined with the help of language models, which also produced first drafts of the Arabic versions. The drafts were then corrected by people:
-
-- an Arabic-language teacher revised the MSA drafts;
-- a further reviewer checked the translations against the English items;
-- two native Saudi Arabic (Najdi) speakers corrected the Najdi drafts.
-
-Two other native speakers, who had not taken part in the corrections, then validated the corpus. One of them, a university lecturer in linguistics, reviewed all 200 versions for meaning equivalence, accuracy, dialect authenticity and naturalness. All scenarios are fictional.
 
 ## Citation
 
